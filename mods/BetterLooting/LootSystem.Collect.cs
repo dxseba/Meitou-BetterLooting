@@ -42,8 +42,14 @@ sealed partial class LootSystem
 
     static string Report(string name, int units, int places, int queued)
     {
+        if (global::Meitou.Localisation.Loc.Language.Code == "ru_RU")
+        {
+            if (units == 0 && queued > 0) return $"{name}: предметов на земле в очереди на сбор — {queued}.";
+            if (units > 0) return $"{name}: собрано предметов — {units}, источников — {places}." +
+                (queued > 0 ? $" Осталось подобрать с земли: {queued}." : "");
+        }
         if (units == 0 && queued > 0) return $"{name} queued {Plural(queued, "ground item")} to pick up.";
-        string taken = units > 0 ? $"{name} looted {Plural(units, "item")} from {Plural(places, "source")}" : $"{name} found nothing worth looting";
+        string taken = units > 0 ? $"{name} looted {Plural(units, "item")} from {Plural(places, "source")}" : (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{name}: ничего ценного не найдено" : $"{name} found nothing worth looting");
         return queued > 0 ? $"{taken}; {Plural(queued, "ground item")} queued to pick up." : taken + ".";
     }
 

@@ -1,0 +1,241 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Collect nearby loot for the selected character using server rules."
+msgstr "Соберите близлежащую добычу для выбранного персонажа, используя правила сервера."
+
+msgid "Select a character and enable Better Looting."
+msgstr "Выберите персонажа и включите Better Looting."
+
+msgid "Loot requested."
+msgstr "Отправлен запрос на сбор добычи."
+
+msgid "Looting key"
+msgstr "Клавиша сбора добычи"
+
+msgid "Preset slots"
+msgstr "Ячейки настроек"
+
+msgid "Slot 1"
+msgstr "Слот 1"
+
+msgid "A name for this slot, for your own use."
+msgstr "Название для этого слота, для вашего собственного использования."
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Keeps the current rules in slot 1."
+msgstr "Сохраняет действующие правила в слоте 1."
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Sets the rules saved in slot 1."
+msgstr "Установите правила, сохраненные в слоте 1."
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Empties slot 1; the current rules stay."
+msgstr "Слот No1; текущие правила остаются."
+
+msgid "Slot 2"
+msgstr "Слот 2"
+
+msgid "Keeps the current rules in slot 2."
+msgstr "Сохраняет действующие правила в слоте 2."
+
+msgid "Sets the rules saved in slot 2."
+msgstr "Установите правила, сохраненные в слоте 2."
+
+msgid "Empties slot 2; the current rules stay."
+msgstr "Слот No2; текущие правила остаются."
+
+msgid "Slot 3"
+msgstr "Слот 3"
+
+msgid "Keeps the current rules in slot 3."
+msgstr "Сохраняет действующие правила в слоте 3."
+
+msgid "Sets the rules saved in slot 3."
+msgstr "Установите правила, сохраненные в слоте 3."
+
+msgid "Empties slot 3; the current rules stay."
+msgstr "Слот No3; текущие правила остаются."
+
+msgid "Slot 4"
+msgstr "Слот 4"
+
+msgid "Keeps the current rules in slot 4."
+msgstr "Сохраняет действующие правила в слоте 4."
+
+msgid "Sets the rules saved in slot 4."
+msgstr "Установите правила, сохраненные в слоте 4."
+
+msgid "Empties slot 4; the current rules stay."
+msgstr "Пустые места 4; действующие правила остаются."
+
+msgid "Slot 5"
+msgstr "Слот 5"
+
+msgid "Keeps the current rules in slot 5."
+msgstr "Сохраняет действующие правила в слоте 5."
+
+msgid "Sets the rules saved in slot 5."
+msgstr "Установите правила, сохраненные в слоте 5."
+
+msgid "Empties slot 5; the current rules stay."
+msgstr "Слот No5; текущие правила остаются."
+
+msgid "slot "
+msgstr "игровой автомат "
+
+msgid "Better Looting"
+msgstr "Лучшая лутовка"
+
+msgid "The looting key (Controls page) with the inventory open: loot nearby bodies. With Alt: store your items nearby."
+msgstr "Ключ от грабежа (страница контроля) с открытым инвентарем: добыча близлежащих тел. С Alt: храните свои вещи поблизости."
+
+msgid "Deposit only by looting rules"
+msgstr "Депозит только по правилам грабежа"
+
+msgid "Off: every item that is not worn is put away. On: only items that pass the looting rules."
+msgstr "Каждый предмет, который не носится, удаляется. На: только те предметы, которые соответствуют правилам грабежа."
+
+msgid "Loot radius (m)"
+msgstr "Радиус лута (м)"
+
+msgid "Metres round the character (10 world units each)."
+msgstr "Метры вокруг персонажа (10 мировых единиц каждая)."
+
+msgid "Minimum value"
+msgstr "Минимальная стоимость"
+
+msgid "Skip items worth less than this each."
+msgstr "Пропустите предметы, которые стоят меньше, чем каждый из них."
+
+msgid "Minimum value per kg"
+msgstr "Минимальное значение для кг"
+
+msgid "Skip items worth less than this per kilogram (weightless items always pass)."
+msgstr "Пропустить предметы стоимостью меньше этого на килограмм (невесомые предметы всегда проходят)."
+
+msgid "Allow stolen items"
+msgstr "Разрешить украденные вещи"
+
+msgid "Also take items that are, or would become, stolen goods."
+msgstr "Также возьмите предметы, которые являются или станут украденными товарами."
+
+msgid "Allow theft for listed items"
+msgstr "Разрешить кражу перечисленных предметов"
+
+msgid "Allow the required list to include stolen goods. Normal crime consequences still apply."
+msgstr "Разрешить в требуемый список включать краденые товары. Нормальные последствия преступности все еще применяются."
+
+msgid "Best items first"
+msgstr "Лучшие вещи в первую очередь"
+
+msgid "Take the most valuable per kilogram first."
+msgstr "Сначала возьмите самый ценный на килограмм."
+
+msgid "Prefer backpack"
+msgstr "Предпочитаю рюкзак"
+
+msgid "Put loot in the worn backpack before the main inventory."
+msgstr "Положите награбленное в изношенный рюкзак перед основным инвентарем."
+
+msgid "Protect player storage"
+msgstr "Защита от хранения игроков"
+
+msgid "Never loot your own storage buildings and containers."
+msgstr "Никогда не разграбляйте собственные складские помещения и контейнеры."
+
+msgid "Pick up ground items"
+msgstr "Подбирать наземные предметы"
+
+msgid "Also queue pick-up orders for up to 32 qualifying items on the ground, nearest first."
+msgstr "Кроме того, в очереди до 32 отборочных пунктов на земле, ближайший первый."
+
+msgid "Always take these items"
+msgstr "Всегда берите эти предметы"
+
+msgid "Names or record ids split by ; or | (name: or id: to say which); they skip the category and price rules."
+msgstr "Имена или идентификаторы записей, разделенные на ; или | (имя: или id: сказать, что); они пропускают категории и правила цен."
+
+msgid "Harvest animals"
+msgstr "Сбор урожая животных"
+
+msgid "Take meat and hides even from unconscious animals. Taking a death item kills the animal."
+msgstr "Берите мясо и прячьтесь даже от бессознательных животных. Взятие предмета смерти убивает животное."
+
+msgid "Allow required death items"
+msgstr "Разрешить необходимые предметы смерти"
+
+msgid "Take explicitly listed death items such as Execute. This kills an unconscious victim."
+msgstr "Возьмите явно перечисленные предметы смерти, такие как Исполнение. Это убивает бессознательных жертв."
+
+msgid "Weapons"
+msgstr "оружие"
+
+msgid "Categories"
+msgstr "Категории"
+
+msgid "Armour"
+msgstr "Броня"
+
+msgid "Food"
+msgstr "Еда"
+
+msgid "Medicine"
+msgstr "Медицина"
+
+msgid "Tools"
+msgstr "Инструменты"
+
+msgid "Materials and resources"
+msgstr "Материалы и ресурсы"
+
+msgid "Blueprints"
+msgstr "чертежи"
+
+msgid "Ammo"
+msgstr "патроны"
+
+msgid "Robotics"
+msgstr "робототехника"
+
+msgid "Books"
+msgstr "Книги"
+
+msgid "Narcotics"
+msgstr "Наркотики"
+
+msgid "Severed limbs"
+msgstr "Сломанные конечности"
+
+msgid "Other"
+msgstr "другой"
+
+msgid "Debug logging"
+msgstr "Отладочный журнал"
+
+msgid "Write every looting step to the mod log."
+msgstr "Запишите каждый шаг грабежа в журнал модов."
+
+msgid "Advanced"
+msgstr "продвинутый"
+
+msgid "STORE_ALL END no storage targets"
+msgstr "STORE_ALL END не имеет цели хранения"
+
+msgid "RequiredItems exceeds 8191 UTF-8 bytes; whitelist disabled"
+msgstr "Необходимые предметы превышают 8191 байт UTF-8; белый список отключен"
+
+msgid "RequiredItems limited to 128 entries"
+msgstr "Требуемые предметы, ограниченные 128 записями"
+
+msgid "String of Cats"
+msgstr "Связка катов"

@@ -45,7 +45,7 @@ static class LootTransfer
 
         long cats = (long)(data.Items.Info(item.Record)?.Value ?? 0) * item.Quantity;
         world.Players.SeatOf(request)!.Faction.Money += cats;
-        world.Post(request, $"{cats} cats added.");
+        world.Post(request, (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Добавлено катов: {cats}." : $"{cats} cats added."));
         owner.Remove(item);
         return true;
     }

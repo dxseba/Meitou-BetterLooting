@@ -29,6 +29,7 @@ public sealed class BetterLootingMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         s_log = context.Log;
 
         // Setting labels and the key's label in the game's language, from the installed original's better_looting catalogues.
@@ -44,7 +45,7 @@ public sealed class BetterLootingMod : IMod
         {
             if (!Settings.Enabled || command.Selected.Count == 0) return "Select a character and enable Better Looting.";
             command.Enqueue(new LootRequest(command.Selected[0], false, RequiredItems.Parse(Settings.RequiredItems, s_log)) { Tick = command.Tick });
-            return "Loot requested.";
+            return global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Отправлен запрос на сбор добычи." : "Loot requested.";
         });
         context.AddKeyAction("loot", "Looting key", Pressed, Binding.Of(Key.O).With(KeyModifiers.Ctrl | KeyModifiers.Shift), Binding.Of(Key.Y).With(KeyModifiers.Shift));   // with Alt: the deposit
         context.Log("Better Looting initialized");

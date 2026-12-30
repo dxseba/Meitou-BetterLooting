@@ -31,7 +31,7 @@ sealed partial class LootSystem
         if (stores.Count == 0)
         {
             BetterLootingMod.Trace(() => "STORE_ALL END no storage targets");
-            world.Post(_request, $"{owner.Name} has no storage of yours within {Settings.LootRadius:0} m.");
+            world.Post(_request, (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{owner.Name}: в радиусе {Settings.LootRadius:0} м нет ваших хранилищ." : $"{owner.Name} has no storage of yours within {Settings.LootRadius:0} m."));
             return;
         }
 
@@ -42,8 +42,8 @@ sealed partial class LootSystem
         int left = carried.Count(c => c.Owner.Items.Contains(c.Item));
         BetterLootingMod.Trace(() => $"deposit by {owner.Name}: {units} item(s) put away, {left} left (no room)");
         world.Post(_request, units > 0
-            ? $"{owner.Name} stored {Plural(units, "item")} in {Plural(used.Count, "storage")}."
-            : $"{owner.Name} had nothing to store.");
+            ? (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{owner.Name}: предметов на хранении — {units}, использовано хранилищ — {used.Count}." : $"{owner.Name} stored {Plural(units, "item")} in {Plural(used.Count, "storage")}.")
+            : (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{owner.Name}: нечего складывать на хранение." : $"{owner.Name} had nothing to store."));
     }
 
     /// <summary>
